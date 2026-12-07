@@ -23,6 +23,28 @@ Diferenca: 0.05
 
 codigo 2:
 
+PARAMETROS DA DISTRIBUICAO
+Requisicoes por dia: 8500000 
+Probabilidade de alerta: 3.124853e-07 
+Parametro lambda: 2.656125 
+
+COMPARACAO DAS DISTRIBUICOES
+ Propriedade Binomial  Poisson
+   Esperanca 2.656125 2.656125
+   Variancia 2.656124 2.656125
+
+Diferenca entre as variancias: 8.3e-07 
+
+
+RESULTADOS DA SIMULACAO
+Dias simulados: 10000 
+Media simulada: 2.6377 
+Variancia simulada: 2.605299 
+
+COMPARACAO COM OS VALORES TEORICOS
+Media teorica: 2.656125 
+Variancia teorica: 2.656124 
+
 codigo 3:
 
 Quantidade de temperaturas Box-Muller: 850 
