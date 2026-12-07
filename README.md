@@ -80,3 +80,75 @@ SIMULACAO CONCLUIDA
 Numero de temperaturas por metodo: 850 
 Temperatura critica: 62.14726
 
+codigo 4:
+
+PRIMEIRAS OBSERVACOES
+   X        T
+1  7 62.88661
+2 11 61.90009
+3  8 61.84995
+4 12 66.79011
+5 13 61.20980
+6  4 67.30765
+
+Dimensoes do conjunto de dados:
+[1] 100   2
+
+CORRELACAO DE PEARSON
+Coeficiente de correlacao: -0.009289781 
+
+TESTE DE CORRELACAO
+
+	Pearson's product-moment correlation
+
+data:  dados$X and dados$T
+t = -0.091968, df = 98, p-value = 0.9269
+alternative hypothesis: true correlation is not equal to 0
+95 percent confidence interval:
+ -0.2053332  0.1874704
+sample estimates:
+         cor 
+-0.009289781 
+
+
+RESUMO DA REGRESSAO LINEAR
+
+Call:
+lm(formula = T ~ X, data = dados)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-7.8764 -2.1442 -0.0122  2.0520  7.8255 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept) 61.91406    1.16164  53.299   <2e-16 ***
+X           -0.01198    0.13024  -0.092    0.927    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 3.394 on 98 degrees of freedom
+Multiple R-squared:  8.63e-05,	Adjusted R-squared:  -0.01012 
+F-statistic: 0.008458 on 1 and 98 DF,  p-value: 0.9269
+
+
+COEFICIENTES DA REGRESSAO
+Intercepto: 61.91406 
+Coeficiente angular: -0.01197809 
+Equacao estimada:
+T = 61.91406 + -0.01197809 * X
+
+COEFICIENTE DE DETERMINACAO
+R2: 8.630003e-05 
+
+RESUMO FINAL
+Correlacao de Pearson: -0.009289781 
+Intercepto: 61.91406 
+Coeficiente angular: -0.01197809 
+Coeficiente de determinacao R2: 8.630003e-05 
+
+Resumo dos residuos:
+    Min.  1st Qu.   Median     Mean  3rd Qu.     Max. 
+-7.87637 -2.14417 -0.01224  0.00000  2.05200  7.82545 
+
+Media dos residuos: -1.41432e-16 
